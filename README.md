@@ -1,25 +1,25 @@
 # Zenos App
 
-Zenos adalah aplikasi untuk **menyimpan link apa pun sebagai pengingat**. Artikel yang ingin dibaca nanti, video, produk yang ingin dibeli, dokumen, tutorial, atau halaman web lainnya: simpan di satu tempat supaya tidak hilang di antara chat, bookmark, dan tab browser.
+Zenos lets you save any link as a reminder, from articles, videos, products, and documents to tutorials, all in one place. Stop losing links between chats, bookmarks, and browser tabs.
 
-## Fitur
+## Features
 
-- Simpan link dari mana saja (artikel, video, produk, dokumen, media sosial, dan lainnya)
-- Beri judul dan catatan singkat pada setiap link
-- Kelompokkan link dengan kategori atau tag
-- Atur pengingat agar link tidak terlupakan
-- Cari link yang sudah tersimpan dengan cepat
-- Login akun agar data aman dan bisa diakses kembali
+- Save links from anywhere (articles, videos, products, documents, social media, and more)
+- Add a title and a short note to every link
+- Organize links with categories or tags
+- Set reminders so saved links are not forgotten
+- Quickly search through your saved links
+- Sign in with an account to keep your data safe and accessible
 
-> Sebagian fitur masih dalam pengembangan. Saat ini halaman **login** sudah tersedia.
+> Some features are still under development. The **login** page is currently available.
 
-## Teknologi
+## Tech Stack
 
 - [Flutter](https://flutter.dev) (Dart)
 - Material 3
-- State management: `ChangeNotifier` bawaan Flutter
+- State management with Flutter's built-in `ChangeNotifier`
 
-## Struktur Proyek
+## Project Structure
 
 ```
 lib/
@@ -43,46 +43,46 @@ lib/
         └── presentation/pages/home_page.dart
 ```
 
-Proyek memakai pola **feature-first**: kode dikelompokkan per fitur, sehingga mudah dikembangkan saat fitur bertambah.
+The project follows a **feature-first** structure, where code is grouped by feature so it stays easy to grow.
 
-## Menjalankan Aplikasi
+## Getting Started
 
-### Prasyarat
+### Prerequisites
 
-- Flutter SDK terpasang (`flutter doctor` tidak menunjukkan masalah)
-- Android SDK dan NDK terpasang
-- Emulator atau perangkat Android yang terhubung
+- Flutter SDK installed (`flutter doctor` reports no issues)
+- Android SDK and NDK installed
+- An Android emulator or a connected Android device
 
-### Langkah
+### Run the app
 
 ```bash
-# ambil dependensi
+# fetch dependencies
 flutter pub get
 
-# jalankan dalam mode debug
+# run in debug mode
 flutter run
 ```
 
-Saat aplikasi berjalan, tekan `r` di terminal untuk hot reload dan `R` untuk hot restart.
+While the app is running, press `r` in the terminal for hot reload and `R` for hot restart.
 
-## Akun Demo
+## Demo Account
 
-Login saat ini memakai data contoh (mock), belum terhubung ke server:
+Login currently uses mock data and is not connected to a server yet.
 
 | Email | Password |
 |---|---|
 | `demo@zenos.app` | `password123` |
 
-## Rencana Pengembangan
+## Roadmap
 
-- [ ] Hubungkan login ke API
-- [ ] Simpan token dengan `flutter_secure_storage`
-- [ ] Tambah, ubah, dan hapus link
-- [ ] Kategori dan tag
-- [ ] Pengingat dengan notifikasi
-- [ ] Pencarian link
-- [ ] Simpan link langsung dari menu Bagikan (share) di aplikasi lain
+- [ ] Connect login to a real API
+- [ ] Store the auth token with `flutter_secure_storage`
+- [ ] Add, edit, and delete links
+- [ ] Categories and tags
+- [ ] Reminders with notifications
+- [ ] Link search
+- [ ] Save links directly from the Share menu of other apps
 
-## Lisensi
+## License
 
-Belum ditentukan.
+Not specified yet.
